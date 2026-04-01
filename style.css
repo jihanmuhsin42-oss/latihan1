@@ -1,0 +1,44 @@
+body {
+    background-color: rgba(10, 192, 238, 0.295);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-container {
+    background: rgba(4, 97, 236, 0.342);
+    width: 380px;
+    padding: 66px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.767);
+}
+.dashboard-box {
+    width: 350px;
+    margin: 0 auto;
+    background: orangered;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: #c2c2c2;
+    background: linear-gradient(red,blue);
+}
+.inputId {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+.inputId input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid;
+    background: transparent;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    border-radius: 50px;
+    margin-bottom: 1.5rem;
+}
+button {
+    padding: 10px;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+}
